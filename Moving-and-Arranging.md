@@ -9,9 +9,13 @@
 
 ## Moving, resizing, and turning
 
-Drag a selected shape to move it across the workplane. The handles around it resize it, and the curved arrows turn it. The arrow above it raises and lowers it.
+Drag a selected shape to move it across the workplane. The handles around it resize it, and the curved arrows turn it.
 
-For exact numbers, use the property bar. See [The Interface](The-Interface#property-bar). For small moves, use the arrow keys. See [Keyboard Shortcuts](Keyboard-Shortcuts#moving-with-the-arrow-keys).
+While you turn a shape, a ring shows how it's going. Drag inside the ring's shaded band to snap to 22.5° steps, or out past the thin outer circle to turn freely by the degree. Hold Shift to snap to 45°. An orange wedge fills the angle turned so far, and the angle shows beside the ring. To turn by an exact amount, click a curved arrow instead of dragging it, type the degrees, and press Enter. The rings stay a usable size however far you zoom out. The arrow above it raises and lowers it. Seen from underneath, the height handle and the arrow move to the bottom, and the height handle changes the bottom instead, keeping the top where it is.
+
+To type an exact size, **click** a handle instead of dragging it. Boxes open where its sizes are shown: width and length for a corner, one of them for an edge, the height for the top handle, and the height off the workplane for the arrow above. Type a value and press Enter, or Tab to the next box. The side across from the handle stays where it is. Esc closes the boxes without changing anything.
+
+You can also use the property bar. See [The Interface](The-Interface#property-bar). For small moves, use the arrow keys. See [Keyboard Shortcuts](Keyboard-Shortcuts#moving-with-the-arrow-keys).
 
 **Smart guides** snap a dragged shape to the edges and centers of the others. Turn them on or off under **View > Smart Guides**.
 

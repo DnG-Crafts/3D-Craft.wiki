@@ -24,9 +24,13 @@ A selected path shows its dimensions, and can have a **stroke**, which gives a l
 
 Sketch and Scribble can show a picture behind your drawing to trace over. Use **Load Image**, then set its width, center, and opacity. It isn't part of the shape.
 
-## Image Plane
+## Reference Image
 
-**Image Plane** puts a picture into the design itself, as a flat plate. It has a width, height, opacity, and facing direction, and is never part of a solid. It's useful as a backdrop to model against.
+**Reference Image**, in Basic Shapes, puts a picture into the design to model against, such as a sketch or a photo. Drag it in or click it, then choose the picture. You can add as many as you like, for example a front and a side view. It has a width, height, opacity, and facing direction, can be kept in front of shapes, and is never part of a solid or an export.
+
+**Scaling it to size:** use **Measure (I)** to click two points on the picture, such as the ends of something whose size you know, then type the length they should be. The picture scales to match, keeping its proportions, and the first point stays where it is.
+
+**Pinning it:** once it's set up, click **Pin in Place**. A pinned picture can't be clicked, selected, or moved, so it stays out of the way while you design. Click **Unpin** on its corner to change it again.
 
 ## Trace a Picture
 

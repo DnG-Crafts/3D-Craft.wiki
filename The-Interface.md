@@ -21,16 +21,29 @@ The ribbon holds the most-used commands in named groups. Hover over an icon to s
 
 | Group | Tools |
 | --- | --- |
-| **File** | New, Open, Save, Import, Export, Print in Slicer |
+| **File** | New, Open, Save, Import, Trace a Picture, Export |
 | **History** | Undo, Redo |
 | **Clipboard** | Copy, Paste, Duplicate, Delete |
-| **Visibility** | Lock, Hide, Show All, Section View, Overhang Map |
+| **Visibility** | Lock, Hide, Show All, Section View |
 | **Combine** | Bundle, Union, and Intersect groups, Ungroup |
 | **Pattern** | Mirror, Pattern |
 | **Split & Shape** | Split for Printing, Cut in Two, Deform, Separate Loose Pieces, Outline Maker, Mold Maker |
 | **Edges & Walls** | Chamfer, Fillet, Hollow, Face |
 | **Mesh** | Sculpt, Edit Mesh |
-| **Arrange** | Align, Drop to Workplane, Lay Flat, Center on Workplane, Auto-Arrange |
+| **Arrange** | Align, Drop to Workplane, Lay Flat, Center on Workplane, Auto-Arrange, Distribute, Make Same Size |
+| **Make** | Makers: threads, gears, boxes, hinges, and the rest |
+| **Print** | Print in Slicer, Overhang Map, Print Estimate |
+
+Buttons with a small arrow in their corner open a list to choose from.
+
+## Right-click menu
+
+Right-click in the view for a menu that suits what's under the pointer. Right-clicking a shape selects it first, unless it's already part of the selection.
+
+- **On a shape:** copy, duplicate, and delete; make it a solid or a hole; group or ungroup; open a sketch or scribble to draw in, or go inside a group; and submenus to arrange it, modify it, or split and shape it. Then lock, hide, zoom to it, set the workplane on it, export it, send it to the slicer, or estimate its print.
+- **On a reference image:** the same, without the modeling tools, and with **Pin in Place**.
+- **On something locked:** unlock it, copy it, hide it, or zoom to it.
+- **On empty space:** paste, select all, show all, undo and redo, fit the view, auto-arrange, and the print estimate.
 
 ## Property bar
 

@@ -6,6 +6,8 @@ Most parts in 3D Craft are built by adding solids and cutting holes.
 
 Any shape can be either one. Select it, then click **Solid** or **Hole** in the Shape panel, or press **S** or **H**. A hole does nothing until it's grouped with a solid.
 
+Where a hole touches a solid or reaches into it, that part of the solid is shaded dark. That shows whether a hole will cut before you group them: a hole that sits just short of a solid leaves it unshaded.
+
 The Library also has a ready-made Box Hole, Cylinder Hole, and Sphere Hole at the start of Basic Shapes.
 
 ## Groups

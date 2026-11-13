@@ -33,7 +33,7 @@ The first time you use Print in Slicer, you may need to pick your slicer with **
 | Zoom | Scroll |
 | Fit the view | F |
 
-The cube in the top left corner of the view jumps to a standard view when you click one of its faces.
+The cube in the top left corner of the view jumps to a standard view when you click one of its faces. You can orbit below the workplane too, and it turns see-through so that you can see the underside of your design.
 
 ## Finding things
 

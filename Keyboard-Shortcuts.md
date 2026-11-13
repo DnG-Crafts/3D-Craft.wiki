@@ -67,7 +67,7 @@
 
 | Keys | Action |
 | --- | --- |
-| Arrows | Move the selection by one snap step |
+| Arrows | Move the selection by one snap step, or 0.01 mm with Snap off |
 | Shift + arrows | Move by ten snap steps |
 | Alt + arrows | Move by 1 mm, whatever the snap is |
 | Ctrl + Up / Down | Raise or lower the selection |
